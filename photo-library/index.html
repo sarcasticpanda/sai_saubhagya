@@ -1,0 +1,1224 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai Saubhagya photo library</title>
+<style>
+  :root { font-family: Arial, Helvetica, sans-serif; color: #272017; background: #fbf7ef; }
+  * { box-sizing: border-box; } body { margin: 0; }
+  header { max-width: 1500px; margin: auto; padding: 2.5rem clamp(1rem, 3vw, 3rem) 1.5rem; }
+  h1 { margin: 0; font-family: Georgia, serif; font-weight: 400; font-size: clamp(2.4rem, 5vw, 5rem); line-height: 1; }
+  header p { max-width: 65ch; color: #5d5247; line-height: 1.55; }
+  .summary { margin-top: 1rem; color: #9a420e; font-weight: 700; }
+  .toolbar { position: sticky; top: 0; z-index: 2; padding: .8rem clamp(1rem, 3vw, 3rem); background: #fbf7efed; border-block: 1px solid #dfd2c0; backdrop-filter: blur(12px); }
+  .toolbar-inner { max-width: 1400px; margin: auto; display: flex; align-items: center; gap: 1rem; }
+  .toolbar label { white-space: nowrap; font-size: .85rem; font-weight: 700; }
+  .toolbar input { width: min(100%, 34rem); padding: .75rem 1rem; border: 1px solid #b9a892; border-radius: .5rem; background: white; color: #272017; font: inherit; }
+  main { max-width: 1500px; margin: auto; padding: 0 clamp(1rem, 3vw, 3rem) 5rem; }
+  .group { margin-top: 3rem; scroll-margin-top: 6rem; }
+  .group-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #cbb9a1; margin-bottom: 1.2rem; }
+  .group-heading h2 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(1.8rem, 3vw, 3rem); margin: 0 0 .65rem; }
+  .group-heading h2 span { font: 700 .8rem Arial, sans-serif; color: #9a420e; vertical-align: middle; }
+  .group-heading p { max-width: 48ch; color: #64594d; font-size: .85rem; line-height: 1.4; }
+  .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 1.2rem; }
+  .photo { min-width: 0; background: #fffdf8; border: 1px solid #dfd2c0; border-radius: .7rem; overflow: hidden; }
+  .photo[hidden], .group[hidden] { display: none; }
+  .photo-preview { display: block; aspect-ratio: 1.15; background: #e8ddcb; overflow: hidden; }
+  .photo-preview img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .2s ease; }
+  .photo-preview:hover img { transform: scale(1.04); }
+  .photo-info { padding: .9rem; } .status { color: #9a420e; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+  h3 { margin: .45rem 0 .35rem; font-size: 1rem; line-height: 1.25; }
+  code { display: block; overflow-wrap: anywhere; color: #4e4439; font-size: .75rem; }
+  .photo-info p { color: #706659; font-size: .75rem; }
+  .open-link { color: #a44411; font-size: .8rem; font-weight: 700; }
+  a:focus-visible, input:focus-visible { outline: 3px solid #a44411; outline-offset: 2px; }
+  #empty { display: none; padding: 2rem 0; }
+  @media(max-width: 640px) { .group-heading { display: block; } .toolbar-inner { display: block; } .toolbar input { margin-top: .5rem; } }
+</style></head><body>
+<header><h1>Sai Saubhagya photo library</h1><p class="summary">128 image files in one view</p>
+<p>Click a picture to open the full file, then copy the image or its filename into chat. The same dish may appear more than once as an original, a crop, or an older copy. The 70-frame handoff sequence and feedback screenshots are not food choices and are not listed individually.</p></header>
+<div class="toolbar"><div class="toolbar-inner"><label for="search">Find a photo</label><input id="search" type="search" placeholder="Try paneer, tiffin, paratha, bulk…" autocomplete="off"></div></div>
+<main><section class="group" aria-label="Website photos">
+      <div class="group-heading"><h2>Website photos <span>66</span></h2><p>Optimised files available to the website. Some are alternate crops or stock examples.</p></div>
+      <div class="photo-grid"><article class="photo" data-search="aloo paratha curd serving aloo-paratha-curd-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/aloo-paratha-curd-serving.jpg" data-dev-href="/images/aloo-paratha-curd-serving.jpg" target="_blank" rel="noopener" aria-label="Open aloo-paratha-curd-serving.jpg full size">
+        <img data-local-src="../public/images/aloo-paratha-curd-serving.jpg" data-dev-src="/images/aloo-paratha-curd-serving.jpg" alt="Aloo Paratha Curd Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Aloo Paratha Curd Serving</h3>
+        <code>aloo-paratha-curd-serving.jpg</code><p>1178 × 1335 · 420 KB</p>
+        <a class="open-link" href="../public/images/aloo-paratha-curd-serving.jpg" data-dev-href="/images/aloo-paratha-curd-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="aloo paratha raita serving aloo-paratha-raita-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/aloo-paratha-raita-serving.jpg" data-dev-href="/images/aloo-paratha-raita-serving.jpg" target="_blank" rel="noopener" aria-label="Open aloo-paratha-raita-serving.jpg full size">
+        <img data-local-src="../public/images/aloo-paratha-raita-serving.jpg" data-dev-src="/images/aloo-paratha-raita-serving.jpg" alt="Aloo Paratha Raita Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Aloo Paratha Raita Serving</h3>
+        <code>aloo-paratha-raita-serving.jpg</code><p>1178 × 1335 · 528 KB</p>
+        <a class="open-link" href="../public/images/aloo-paratha-raita-serving.jpg" data-dev-href="/images/aloo-paratha-raita-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="aloo paratha serving aloo-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/aloo-paratha-serving.jpg" data-dev-href="/images/aloo-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open aloo-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/aloo-paratha-serving.jpg" data-dev-src="/images/aloo-paratha-serving.jpg" alt="Aloo Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Aloo Paratha Serving</h3>
+        <code>aloo-paratha-serving.jpg</code><p>710 × 805 · 183 KB</p>
+        <a class="open-link" href="../public/images/aloo-paratha-serving.jpg" data-dev-href="/images/aloo-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="boondi raita serving boondi-raita-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/boondi-raita-serving.jpg" data-dev-href="/images/boondi-raita-serving.jpg" target="_blank" rel="noopener" aria-label="Open boondi-raita-serving.jpg full size">
+        <img data-local-src="../public/images/boondi-raita-serving.jpg" data-dev-src="/images/boondi-raita-serving.jpg" alt="Boondi Raita Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Boondi Raita Serving</h3>
+        <code>boondi-raita-serving.jpg</code><p>191 × 172 · 20 KB</p>
+        <a class="open-link" href="../public/images/boondi-raita-serving.jpg" data-dev-href="/images/boondi-raita-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="bulk packed meals serving bulk-packed-meals-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/bulk-packed-meals-serving.jpg" data-dev-href="/images/bulk-packed-meals-serving.jpg" target="_blank" rel="noopener" aria-label="Open bulk-packed-meals-serving.jpg full size">
+        <img data-local-src="../public/images/bulk-packed-meals-serving.jpg" data-dev-src="/images/bulk-packed-meals-serving.jpg" alt="Bulk Packed Meals Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Bulk Packed Meals Serving</h3>
+        <code>bulk-packed-meals-serving.jpg</code><p>702 × 465 · 151 KB</p>
+        <a class="open-link" href="../public/images/bulk-packed-meals-serving.jpg" data-dev-href="/images/bulk-packed-meals-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="bulk party trays serving bulk-party-trays-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/bulk-party-trays-serving.jpg" data-dev-href="/images/bulk-party-trays-serving.jpg" target="_blank" rel="noopener" aria-label="Open bulk-party-trays-serving.jpg full size">
+        <img data-local-src="../public/images/bulk-party-trays-serving.jpg" data-dev-src="/images/bulk-party-trays-serving.jpg" alt="Bulk Party Trays Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Bulk Party Trays Serving</h3>
+        <code>bulk-party-trays-serving.jpg</code><p>840 × 1871 · 442 KB</p>
+        <a class="open-link" href="../public/images/bulk-party-trays-serving.jpg" data-dev-href="/images/bulk-party-trays-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="bulk thali serving bulk-thali-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/bulk-thali-serving.jpg" data-dev-href="/images/bulk-thali-serving.jpg" target="_blank" rel="noopener" aria-label="Open bulk-thali-serving.jpg full size">
+        <img data-local-src="../public/images/bulk-thali-serving.jpg" data-dev-src="/images/bulk-thali-serving.jpg" alt="Bulk Thali Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Bulk Thali Serving</h3>
+        <code>bulk-thali-serving.jpg</code><p>856 × 1837 · 602 KB</p>
+        <a class="open-link" href="../public/images/bulk-thali-serving.jpg" data-dev-href="/images/bulk-thali-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="catering serving example catering-serving-example.jpg available">
+      <a class="photo-preview" href="../public/images/catering-serving-example.jpg" data-dev-href="/images/catering-serving-example.jpg" target="_blank" rel="noopener" aria-label="Open catering-serving-example.jpg full size">
+        <img data-local-src="../public/images/catering-serving-example.jpg" data-dev-src="/images/catering-serving-example.jpg" alt="Catering Serving Example" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Catering Serving Example</h3>
+        <code>catering-serving-example.jpg</code><p>750 × 572 · 190 KB</p>
+        <a class="open-link" href="../public/images/catering-serving-example.jpg" data-dev-href="/images/catering-serving-example.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="catering thali catering-thali.jpg stock photo">
+      <a class="photo-preview" href="../public/images/catering-thali.jpg" data-dev-href="/images/catering-thali.jpg" target="_blank" rel="noopener" aria-label="Open catering-thali.jpg full size">
+        <img data-local-src="../public/images/catering-thali.jpg" data-dev-src="/images/catering-thali.jpg" alt="Catering Thali" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Catering Thali</h3>
+        <code>catering-thali.jpg</code><p>1400 × 1866 · 604 KB</p>
+        <a class="open-link" href="../public/images/catering-thali.jpg" data-dev-href="/images/catering-thali.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="chana dal paratha serving chana-dal-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/chana-dal-paratha-serving.jpg" data-dev-href="/images/chana-dal-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open chana-dal-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/chana-dal-paratha-serving.jpg" data-dev-src="/images/chana-dal-paratha-serving.jpg" alt="Chana Dal Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Chana Dal Paratha Serving</h3>
+        <code>chana-dal-paratha-serving.jpg</code><p>440 × 535 · 96 KB</p>
+        <a class="open-link" href="../public/images/chana-dal-paratha-serving.jpg" data-dev-href="/images/chana-dal-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="chana paratha serving chana-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/chana-paratha-serving.jpg" data-dev-href="/images/chana-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open chana-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/chana-paratha-serving.jpg" data-dev-src="/images/chana-paratha-serving.jpg" alt="Chana Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Chana Paratha Serving</h3>
+        <code>chana-paratha-serving.jpg</code><p>1270 × 874 · 359 KB</p>
+        <a class="open-link" href="../public/images/chana-paratha-serving.jpg" data-dev-href="/images/chana-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="chole rice sweet serving chole-rice-sweet-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/chole-rice-sweet-serving.jpg" data-dev-href="/images/chole-rice-sweet-serving.jpg" target="_blank" rel="noopener" aria-label="Open chole-rice-sweet-serving.jpg full size">
+        <img data-local-src="../public/images/chole-rice-sweet-serving.jpg" data-dev-src="/images/chole-rice-sweet-serving.jpg" alt="Chole Rice Sweet Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Chole Rice Sweet Serving</h3>
+        <code>chole-rice-sweet-serving.jpg</code><p>497 × 527 · 128 KB</p>
+        <a class="open-link" href="../public/images/chole-rice-sweet-serving.jpg" data-dev-href="/images/chole-rice-sweet-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="daily thali daily-thali.jpg stock photo">
+      <a class="photo-preview" href="../public/images/daily-thali.jpg" data-dev-href="/images/daily-thali.jpg" target="_blank" rel="noopener" aria-label="Open daily-thali.jpg full size">
+        <img data-local-src="../public/images/daily-thali.jpg" data-dev-src="/images/daily-thali.jpg" alt="Daily Thali" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Daily Thali</h3>
+        <code>daily-thali.jpg</code><p>1400 × 1050 · 226 KB</p>
+        <a class="open-link" href="../public/images/daily-thali.jpg" data-dev-href="/images/daily-thali.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="dal tadka serving dal-tadka-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/dal-tadka-serving.jpg" data-dev-href="/images/dal-tadka-serving.jpg" target="_blank" rel="noopener" aria-label="Open dal-tadka-serving.jpg full size">
+        <img data-local-src="../public/images/dal-tadka-serving.jpg" data-dev-src="/images/dal-tadka-serving.jpg" alt="Dal Tadka Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Dal Tadka Serving</h3>
+        <code>dal-tadka-serving.jpg</code><p>360 × 278 · 53 KB</p>
+        <a class="open-link" href="../public/images/dal-tadka-serving.jpg" data-dev-href="/images/dal-tadka-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="fried dal fara serving fried-dal-fara-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/fried-dal-fara-serving.jpg" data-dev-href="/images/fried-dal-fara-serving.jpg" target="_blank" rel="noopener" aria-label="Open fried-dal-fara-serving.jpg full size">
+        <img data-local-src="../public/images/fried-dal-fara-serving.jpg" data-dev-src="/images/fried-dal-fara-serving.jpg" alt="Fried Dal Fara Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Fried Dal Fara Serving</h3>
+        <code>fried-dal-fara-serving.jpg</code><p>1668 × 943 · 579 KB</p>
+        <a class="open-link" href="../public/images/fried-dal-fara-serving.jpg" data-dev-href="/images/fried-dal-fara-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="fried rice half serving fried-rice-half-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/fried-rice-half-serving.jpg" data-dev-href="/images/fried-rice-half-serving.jpg" target="_blank" rel="noopener" aria-label="Open fried-rice-half-serving.jpg full size">
+        <img data-local-src="../public/images/fried-rice-half-serving.jpg" data-dev-src="/images/fried-rice-half-serving.jpg" alt="Fried Rice Half Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Fried Rice Half Serving</h3>
+        <code>fried-rice-half-serving.jpg</code><p>350 × 662 · 125 KB</p>
+        <a class="open-link" href="../public/images/fried-rice-half-serving.jpg" data-dev-href="/images/fried-rice-half-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="fruit curd serving fruit-curd-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/fruit-curd-serving.jpg" data-dev-href="/images/fruit-curd-serving.jpg" target="_blank" rel="noopener" aria-label="Open fruit-curd-serving.jpg full size">
+        <img data-local-src="../public/images/fruit-curd-serving.jpg" data-dev-src="/images/fruit-curd-serving.jpg" alt="Fruit Curd Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Fruit Curd Serving</h3>
+        <code>fruit-curd-serving.jpg</code><p>501 × 607 · 128 KB</p>
+        <a class="open-link" href="../public/images/fruit-curd-serving.jpg" data-dev-href="/images/fruit-curd-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="full spread serving full-spread-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/full-spread-serving.jpg" data-dev-href="/images/full-spread-serving.jpg" target="_blank" rel="noopener" aria-label="Open full-spread-serving.jpg full size">
+        <img data-local-src="../public/images/full-spread-serving.jpg" data-dev-src="/images/full-spread-serving.jpg" alt="Full Spread Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Full Spread Serving</h3>
+        <code>full-spread-serving.jpg</code><p>1254 × 880 · 491 KB</p>
+        <a class="open-link" href="../public/images/full-spread-serving.jpg" data-dev-href="/images/full-spread-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="gobi paratha serving gobi-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/gobi-paratha-serving.jpg" data-dev-href="/images/gobi-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open gobi-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/gobi-paratha-serving.jpg" data-dev-src="/images/gobi-paratha-serving.jpg" alt="Gobi Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Gobi Paratha Serving</h3>
+        <code>gobi-paratha-serving.jpg</code><p>1448 × 980 · 368 KB</p>
+        <a class="open-link" href="../public/images/gobi-paratha-serving.jpg" data-dev-href="/images/gobi-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="hero tiffin serving hero-tiffin-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/hero-tiffin-serving.jpg" data-dev-href="/images/hero-tiffin-serving.jpg" target="_blank" rel="noopener" aria-label="Open hero-tiffin-serving.jpg full size">
+        <img data-local-src="../public/images/hero-tiffin-serving.jpg" data-dev-src="/images/hero-tiffin-serving.jpg" alt="Hero Tiffin Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Hero Tiffin Serving</h3>
+        <code>hero-tiffin-serving.jpg</code><p>1086 × 1255 · 467 KB</p>
+        <a class="open-link" href="../public/images/hero-tiffin-serving.jpg" data-dev-href="/images/hero-tiffin-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="hero vegetarian thali hero-vegetarian-thali.jpg stock photo">
+      <a class="photo-preview" href="../public/images/hero-vegetarian-thali.jpg" data-dev-href="/images/hero-vegetarian-thali.jpg" target="_blank" rel="noopener" aria-label="Open hero-vegetarian-thali.jpg full size">
+        <img data-local-src="../public/images/hero-vegetarian-thali.jpg" data-dev-src="/images/hero-vegetarian-thali.jpg" alt="Hero Vegetarian Thali" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Hero Vegetarian Thali</h3>
+        <code>hero-vegetarian-thali.jpg</code><p>1600 × 2133 · 888 KB</p>
+        <a class="open-link" href="../public/images/hero-vegetarian-thali.jpg" data-dev-href="/images/hero-vegetarian-thali.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="jeera rice serving jeera-rice-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/jeera-rice-serving.jpg" data-dev-href="/images/jeera-rice-serving.jpg" target="_blank" rel="noopener" aria-label="Open jeera-rice-serving.jpg full size">
+        <img data-local-src="../public/images/jeera-rice-serving.jpg" data-dev-src="/images/jeera-rice-serving.jpg" alt="Jeera Rice Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Jeera Rice Serving</h3>
+        <code>jeera-rice-serving.jpg</code><p>552 × 532 · 88 KB</p>
+        <a class="open-link" href="../public/images/jeera-rice-serving.jpg" data-dev-href="/images/jeera-rice-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="kadhi rice serving kadhi-rice-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/kadhi-rice-serving.jpg" data-dev-href="/images/kadhi-rice-serving.jpg" target="_blank" rel="noopener" aria-label="Open kadhi-rice-serving.jpg full size">
+        <img data-local-src="../public/images/kadhi-rice-serving.jpg" data-dev-src="/images/kadhi-rice-serving.jpg" alt="Kadhi Rice Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Kadhi Rice Serving</h3>
+        <code>kadhi-rice-serving.jpg</code><p>507 × 495 · 69 KB</p>
+        <a class="open-link" href="../public/images/kadhi-rice-serving.jpg" data-dev-href="/images/kadhi-rice-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="laccha paratha combo serving laccha-paratha-combo-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/laccha-paratha-combo-serving.jpg" data-dev-href="/images/laccha-paratha-combo-serving.jpg" target="_blank" rel="noopener" aria-label="Open laccha-paratha-combo-serving.jpg full size">
+        <img data-local-src="../public/images/laccha-paratha-combo-serving.jpg" data-dev-src="/images/laccha-paratha-combo-serving.jpg" alt="Laccha Paratha Combo Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Laccha Paratha Combo Serving</h3>
+        <code>laccha-paratha-combo-serving.jpg</code><p>1136 × 1385 · 609 KB</p>
+        <a class="open-link" href="../public/images/laccha-paratha-combo-serving.jpg" data-dev-href="/images/laccha-paratha-combo-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="laccha paratha serving laccha-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/laccha-paratha-serving.jpg" data-dev-href="/images/laccha-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open laccha-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/laccha-paratha-serving.jpg" data-dev-src="/images/laccha-paratha-serving.jpg" alt="Laccha Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Laccha Paratha Serving</h3>
+        <code>laccha-paratha-serving.jpg</code><p>450 × 548 · 125 KB</p>
+        <a class="open-link" href="../public/images/laccha-paratha-serving.jpg" data-dev-href="/images/laccha-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="laccha paratha laccha-paratha.jpg stock photo">
+      <a class="photo-preview" href="../public/images/laccha-paratha.jpg" data-dev-href="/images/laccha-paratha.jpg" target="_blank" rel="noopener" aria-label="Open laccha-paratha.jpg full size">
+        <img data-local-src="../public/images/laccha-paratha.jpg" data-dev-src="/images/laccha-paratha.jpg" alt="Laccha Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Laccha Paratha</h3>
+        <code>laccha-paratha.jpg</code><p>1400 × 933 · 140 KB</p>
+        <a class="open-link" href="../public/images/laccha-paratha.jpg" data-dev-href="/images/laccha-paratha.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="matar paneer serving matar-paneer-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/matar-paneer-serving.jpg" data-dev-href="/images/matar-paneer-serving.jpg" target="_blank" rel="noopener" aria-label="Open matar-paneer-serving.jpg full size">
+        <img data-local-src="../public/images/matar-paneer-serving.jpg" data-dev-src="/images/matar-paneer-serving.jpg" alt="Matar Paneer Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Matar Paneer Serving</h3>
+        <code>matar-paneer-serving.jpg</code><p>381 × 660 · 128 KB</p>
+        <a class="open-link" href="../public/images/matar-paneer-serving.jpg" data-dev-href="/images/matar-paneer-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="matar pulao serving matar-pulao-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/matar-pulao-serving.jpg" data-dev-href="/images/matar-pulao-serving.jpg" target="_blank" rel="noopener" aria-label="Open matar-pulao-serving.jpg full size">
+        <img data-local-src="../public/images/matar-pulao-serving.jpg" data-dev-src="/images/matar-pulao-serving.jpg" alt="Matar Pulao Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Matar Pulao Serving</h3>
+        <code>matar-pulao-serving.jpg</code><p>490 × 482 · 107 KB</p>
+        <a class="open-link" href="../public/images/matar-pulao-serving.jpg" data-dev-href="/images/matar-pulao-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="menu gathering menu-gathering.jpg older copy">
+      <a class="photo-preview" href="../public/images/menu-gathering.jpg" data-dev-href="/images/menu-gathering.jpg" target="_blank" rel="noopener" aria-label="Open menu-gathering.jpg full size">
+        <img data-local-src="../public/images/menu-gathering.jpg" data-dev-src="/images/menu-gathering.jpg" alt="Menu Gathering" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Older copy</span><h3>Menu Gathering</h3>
+        <code>menu-gathering.jpg</code><p>1400 × 1050 · 226 KB</p>
+        <a class="open-link" href="../public/images/menu-gathering.jpg" data-dev-href="/images/menu-gathering.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="menu lavish menu-lavish.jpg older copy">
+      <a class="photo-preview" href="../public/images/menu-lavish.jpg" data-dev-href="/images/menu-lavish.jpg" target="_blank" rel="noopener" aria-label="Open menu-lavish.jpg full size">
+        <img data-local-src="../public/images/menu-lavish.jpg" data-dev-src="/images/menu-lavish.jpg" alt="Menu Lavish" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Older copy</span><h3>Menu Lavish</h3>
+        <code>menu-lavish.jpg</code><p>1600 × 2133 · 888 KB</p>
+        <a class="open-link" href="../public/images/menu-lavish.jpg" data-dev-href="/images/menu-lavish.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="menu morning menu-morning.jpg older copy">
+      <a class="photo-preview" href="../public/images/menu-morning.jpg" data-dev-href="/images/menu-morning.jpg" target="_blank" rel="noopener" aria-label="Open menu-morning.jpg full size">
+        <img data-local-src="../public/images/menu-morning.jpg" data-dev-src="/images/menu-morning.jpg" alt="Menu Morning" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Older copy</span><h3>Menu Morning</h3>
+        <code>menu-morning.jpg</code><p>1400 × 1050 · 257 KB</p>
+        <a class="open-link" href="../public/images/menu-morning.jpg" data-dev-href="/images/menu-morning.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="menu paratha menu-paratha.jpg older copy">
+      <a class="photo-preview" href="../public/images/menu-paratha.jpg" data-dev-href="/images/menu-paratha.jpg" target="_blank" rel="noopener" aria-label="Open menu-paratha.jpg full size">
+        <img data-local-src="../public/images/menu-paratha.jpg" data-dev-src="/images/menu-paratha.jpg" alt="Menu Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Older copy</span><h3>Menu Paratha</h3>
+        <code>menu-paratha.jpg</code><p>1400 × 933 · 140 KB</p>
+        <a class="open-link" href="../public/images/menu-paratha.jpg" data-dev-href="/images/menu-paratha.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="og cover og-cover.jpg on site">
+      <a class="photo-preview" href="../public/images/og-cover.jpg" data-dev-href="/images/og-cover.jpg" target="_blank" rel="noopener" aria-label="Open og-cover.jpg full size">
+        <img data-local-src="../public/images/og-cover.jpg" data-dev-src="/images/og-cover.jpg" alt="Og Cover" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Og Cover</h3>
+        <code>og-cover.jpg</code><p>1200 × 630 · 137 KB</p>
+        <a class="open-link" href="../public/images/og-cover.jpg" data-dev-href="/images/og-cover.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="packed tiffin serving packed-tiffin-serving.jpg available">
+      <a class="photo-preview" href="../public/images/packed-tiffin-serving.jpg" data-dev-href="/images/packed-tiffin-serving.jpg" target="_blank" rel="noopener" aria-label="Open packed-tiffin-serving.jpg full size">
+        <img data-local-src="../public/images/packed-tiffin-serving.jpg" data-dev-src="/images/packed-tiffin-serving.jpg" alt="Packed Tiffin Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Packed Tiffin Serving</h3>
+        <code>packed-tiffin-serving.jpg</code><p>1086 × 1255 · 467 KB</p>
+        <a class="open-link" href="../public/images/packed-tiffin-serving.jpg" data-dev-href="/images/packed-tiffin-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="paneer butter masala serving paneer-butter-masala-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/paneer-butter-masala-serving.jpg" data-dev-href="/images/paneer-butter-masala-serving.jpg" target="_blank" rel="noopener" aria-label="Open paneer-butter-masala-serving.jpg full size">
+        <img data-local-src="../public/images/paneer-butter-masala-serving.jpg" data-dev-src="/images/paneer-butter-masala-serving.jpg" alt="Paneer Butter Masala Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Paneer Butter Masala Serving</h3>
+        <code>paneer-butter-masala-serving.jpg</code><p>358 × 642 · 130 KB</p>
+        <a class="open-link" href="../public/images/paneer-butter-masala-serving.jpg" data-dev-href="/images/paneer-butter-masala-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="paneer manchurian fried rice serving paneer-manchurian-fried-rice-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/paneer-manchurian-fried-rice-serving.jpg" data-dev-href="/images/paneer-manchurian-fried-rice-serving.jpg" target="_blank" rel="noopener" aria-label="Open paneer-manchurian-fried-rice-serving.jpg full size">
+        <img data-local-src="../public/images/paneer-manchurian-fried-rice-serving.jpg" data-dev-src="/images/paneer-manchurian-fried-rice-serving.jpg" alt="Paneer Manchurian Fried Rice Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Paneer Manchurian Fried Rice Serving</h3>
+        <code>paneer-manchurian-fried-rice-serving.jpg</code><p>446 × 813 · 180 KB</p>
+        <a class="open-link" href="../public/images/paneer-manchurian-fried-rice-serving.jpg" data-dev-href="/images/paneer-manchurian-fried-rice-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="paneer paratha gravy serving paneer-paratha-gravy-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/paneer-paratha-gravy-serving.jpg" data-dev-href="/images/paneer-paratha-gravy-serving.jpg" target="_blank" rel="noopener" aria-label="Open paneer-paratha-gravy-serving.jpg full size">
+        <img data-local-src="../public/images/paneer-paratha-gravy-serving.jpg" data-dev-src="/images/paneer-paratha-gravy-serving.jpg" alt="Paneer Paratha Gravy Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Paneer Paratha Gravy Serving</h3>
+        <code>paneer-paratha-gravy-serving.jpg</code><p>1668 × 943 · 510 KB</p>
+        <a class="open-link" href="../public/images/paneer-paratha-gravy-serving.jpg" data-dev-href="/images/paneer-paratha-gravy-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="paneer paratha serving paneer-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/paneer-paratha-serving.jpg" data-dev-href="/images/paneer-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open paneer-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/paneer-paratha-serving.jpg" data-dev-src="/images/paneer-paratha-serving.jpg" alt="Paneer Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Paneer Paratha Serving</h3>
+        <code>paneer-paratha-serving.jpg</code><p>1254 × 709 · 301 KB</p>
+        <a class="open-link" href="../public/images/paneer-paratha-serving.jpg" data-dev-href="/images/paneer-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="paneer thali serving paneer-thali-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/paneer-thali-serving.jpg" data-dev-href="/images/paneer-thali-serving.jpg" target="_blank" rel="noopener" aria-label="Open paneer-thali-serving.jpg full size">
+        <img data-local-src="../public/images/paneer-thali-serving.jpg" data-dev-src="/images/paneer-thali-serving.jpg" alt="Paneer Thali Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Paneer Thali Serving</h3>
+        <code>paneer-thali-serving.jpg</code><p>1254 × 1254 · 470 KB</p>
+        <a class="open-link" href="../public/images/paneer-thali-serving.jpg" data-dev-href="/images/paneer-thali-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="party thali serving party-thali-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/party-thali-serving.jpg" data-dev-href="/images/party-thali-serving.jpg" target="_blank" rel="noopener" aria-label="Open party-thali-serving.jpg full size">
+        <img data-local-src="../public/images/party-thali-serving.jpg" data-dev-src="/images/party-thali-serving.jpg" alt="Party Thali Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Party Thali Serving</h3>
+        <code>party-thali-serving.jpg</code><p>907 × 535 · 187 KB</p>
+        <a class="open-link" href="../public/images/party-thali-serving.jpg" data-dev-href="/images/party-thali-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="pav bhaji bulk serving pav-bhaji-bulk-serving.jpg available">
+      <a class="photo-preview" href="../public/images/pav-bhaji-bulk-serving.jpg" data-dev-href="/images/pav-bhaji-bulk-serving.jpg" target="_blank" rel="noopener" aria-label="Open pav-bhaji-bulk-serving.jpg full size">
+        <img data-local-src="../public/images/pav-bhaji-bulk-serving.jpg" data-dev-src="/images/pav-bhaji-bulk-serving.jpg" alt="Pav Bhaji Bulk Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Pav Bhaji Bulk Serving</h3>
+        <code>pav-bhaji-bulk-serving.jpg</code><p>1672 × 905 · 513 KB</p>
+        <a class="open-link" href="../public/images/pav-bhaji-bulk-serving.jpg" data-dev-href="/images/pav-bhaji-bulk-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="pav bhaji serving pav-bhaji-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/pav-bhaji-serving.jpg" data-dev-href="/images/pav-bhaji-serving.jpg" target="_blank" rel="noopener" aria-label="Open pav-bhaji-serving.jpg full size">
+        <img data-local-src="../public/images/pav-bhaji-serving.jpg" data-dev-src="/images/pav-bhaji-serving.jpg" alt="Pav Bhaji Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Pav Bhaji Serving</h3>
+        <code>pav-bhaji-serving.jpg</code><p>760 × 690 · 194 KB</p>
+        <a class="open-link" href="../public/images/pav-bhaji-serving.jpg" data-dev-href="/images/pav-bhaji-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="poha poha.jpg stock photo">
+      <a class="photo-preview" href="../public/images/poha.jpg" data-dev-href="/images/poha.jpg" target="_blank" rel="noopener" aria-label="Open poha.jpg full size">
+        <img data-local-src="../public/images/poha.jpg" data-dev-src="/images/poha.jpg" alt="Poha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Poha</h3>
+        <code>poha.jpg</code><p>1400 × 1050 · 257 KB</p>
+        <a class="open-link" href="../public/images/poha.jpg" data-dev-href="/images/poha.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="poori sabzi serving poori-sabzi-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/poori-sabzi-serving.jpg" data-dev-href="/images/poori-sabzi-serving.jpg" target="_blank" rel="noopener" aria-label="Open poori-sabzi-serving.jpg full size">
+        <img data-local-src="../public/images/poori-sabzi-serving.jpg" data-dev-src="/images/poori-sabzi-serving.jpg" alt="Poori Sabzi Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Poori Sabzi Serving</h3>
+        <code>poori-sabzi-serving.jpg</code><p>525 × 530 · 107 KB</p>
+        <a class="open-link" href="../public/images/poori-sabzi-serving.jpg" data-dev-href="/images/poori-sabzi-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="poori serving poori-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/poori-serving.jpg" data-dev-href="/images/poori-serving.jpg" target="_blank" rel="noopener" aria-label="Open poori-serving.jpg full size">
+        <img data-local-src="../public/images/poori-serving.jpg" data-dev-src="/images/poori-serving.jpg" alt="Poori Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Poori Serving</h3>
+        <code>poori-serving.jpg</code><p>525 × 530 · 107 KB</p>
+        <a class="open-link" href="../public/images/poori-serving.jpg" data-dev-href="/images/poori-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="rajma rice sweet serving rajma-rice-sweet-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/rajma-rice-sweet-serving.jpg" data-dev-href="/images/rajma-rice-sweet-serving.jpg" target="_blank" rel="noopener" aria-label="Open rajma-rice-sweet-serving.jpg full size">
+        <img data-local-src="../public/images/rajma-rice-sweet-serving.jpg" data-dev-src="/images/rajma-rice-sweet-serving.jpg" alt="Rajma Rice Sweet Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Rajma Rice Sweet Serving</h3>
+        <code>rajma-rice-sweet-serving.jpg</code><p>580 × 513 · 124 KB</p>
+        <a class="open-link" href="../public/images/rajma-rice-sweet-serving.jpg" data-dev-href="/images/rajma-rice-sweet-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="regular tiffin serving regular-tiffin-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/regular-tiffin-serving.jpg" data-dev-href="/images/regular-tiffin-serving.jpg" target="_blank" rel="noopener" aria-label="Open regular-tiffin-serving.jpg full size">
+        <img data-local-src="../public/images/regular-tiffin-serving.jpg" data-dev-src="/images/regular-tiffin-serving.jpg" alt="Regular Tiffin Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Regular Tiffin Serving</h3>
+        <code>regular-tiffin-serving.jpg</code><p>1254 × 1190 · 488 KB</p>
+        <a class="open-link" href="../public/images/regular-tiffin-serving.jpg" data-dev-href="/images/regular-tiffin-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="regular tiffin two meals regular-tiffin-two-meals.png on site">
+      <a class="photo-preview" href="../public/images/regular-tiffin-two-meals.png" data-dev-href="/images/regular-tiffin-two-meals.png" target="_blank" rel="noopener" aria-label="Open regular-tiffin-two-meals.png full size">
+        <img data-local-src="../public/images/regular-tiffin-two-meals.png" data-dev-src="/images/regular-tiffin-two-meals.png" alt="Regular Tiffin Two Meals" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Regular Tiffin Two Meals</h3>
+        <code>regular-tiffin-two-meals.png</code><p>695 × 502 · 648 KB</p>
+        <a class="open-link" href="../public/images/regular-tiffin-two-meals.png" data-dev-href="/images/regular-tiffin-two-meals.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sabudana poori serving sabudana-poori-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/sabudana-poori-serving.jpg" data-dev-href="/images/sabudana-poori-serving.jpg" target="_blank" rel="noopener" aria-label="Open sabudana-poori-serving.jpg full size">
+        <img data-local-src="../public/images/sabudana-poori-serving.jpg" data-dev-src="/images/sabudana-poori-serving.jpg" alt="Sabudana Poori Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Sabudana Poori Serving</h3>
+        <code>sabudana-poori-serving.jpg</code><p>932 × 508 · 165 KB</p>
+        <a class="open-link" href="../public/images/sabudana-poori-serving.jpg" data-dev-href="/images/sabudana-poori-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sai gobi paratha sai-gobi-paratha.jpg available">
+      <a class="photo-preview" href="../public/images/sai-gobi-paratha.jpg" data-dev-href="/images/sai-gobi-paratha.jpg" target="_blank" rel="noopener" aria-label="Open sai-gobi-paratha.jpg full size">
+        <img data-local-src="../public/images/sai-gobi-paratha.jpg" data-dev-src="/images/sai-gobi-paratha.jpg" alt="Sai Gobi Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Sai Gobi Paratha</h3>
+        <code>sai-gobi-paratha.jpg</code><p>1080 × 530 · 146 KB</p>
+        <a class="open-link" href="../public/images/sai-gobi-paratha.jpg" data-dev-href="/images/sai-gobi-paratha.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sai paratha meal focus sai-paratha-meal-focus.jpg older copy">
+      <a class="photo-preview" href="../public/images/sai-paratha-meal-focus.jpg" data-dev-href="/images/sai-paratha-meal-focus.jpg" target="_blank" rel="noopener" aria-label="Open sai-paratha-meal-focus.jpg full size">
+        <img data-local-src="../public/images/sai-paratha-meal-focus.jpg" data-dev-src="/images/sai-paratha-meal-focus.jpg" alt="Sai Paratha Meal Focus" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Older copy</span><h3>Sai Paratha Meal Focus</h3>
+        <code>sai-paratha-meal-focus.jpg</code><p>995 × 890 · 205 KB</p>
+        <a class="open-link" href="../public/images/sai-paratha-meal-focus.jpg" data-dev-href="/images/sai-paratha-meal-focus.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sai paratha meal sai-paratha-meal.jpg available">
+      <a class="photo-preview" href="../public/images/sai-paratha-meal.jpg" data-dev-href="/images/sai-paratha-meal.jpg" target="_blank" rel="noopener" aria-label="Open sai-paratha-meal.jpg full size">
+        <img data-local-src="../public/images/sai-paratha-meal.jpg" data-dev-src="/images/sai-paratha-meal.jpg" alt="Sai Paratha Meal" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Sai Paratha Meal</h3>
+        <code>sai-paratha-meal.jpg</code><p>1478 × 818 · 244 KB</p>
+        <a class="open-link" href="../public/images/sai-paratha-meal.jpg" data-dev-href="/images/sai-paratha-meal.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sai tiffin carriers sai-tiffin-carriers.jpg on site">
+      <a class="photo-preview" href="../public/images/sai-tiffin-carriers.jpg" data-dev-href="/images/sai-tiffin-carriers.jpg" target="_blank" rel="noopener" aria-label="Open sai-tiffin-carriers.jpg full size">
+        <img data-local-src="../public/images/sai-tiffin-carriers.jpg" data-dev-src="/images/sai-tiffin-carriers.jpg" alt="Sai Tiffin Carriers" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Sai Tiffin Carriers</h3>
+        <code>sai-tiffin-carriers.jpg</code><p>760 × 710 · 96 KB</p>
+        <a class="open-link" href="../public/images/sai-tiffin-carriers.jpg" data-dev-href="/images/sai-tiffin-carriers.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sai tiffin meal sai-tiffin-meal.jpg available">
+      <a class="photo-preview" href="../public/images/sai-tiffin-meal.jpg" data-dev-href="/images/sai-tiffin-meal.jpg" target="_blank" rel="noopener" aria-label="Open sai-tiffin-meal.jpg full size">
+        <img data-local-src="../public/images/sai-tiffin-meal.jpg" data-dev-src="/images/sai-tiffin-meal.jpg" alt="Sai Tiffin Meal" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Sai Tiffin Meal</h3>
+        <code>sai-tiffin-meal.jpg</code><p>894 × 600 · 109 KB</p>
+        <a class="open-link" href="../public/images/sai-tiffin-meal.jpg" data-dev-href="/images/sai-tiffin-meal.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sai tiffin service sai-tiffin-service.jpg available">
+      <a class="photo-preview" href="../public/images/sai-tiffin-service.jpg" data-dev-href="/images/sai-tiffin-service.jpg" target="_blank" rel="noopener" aria-label="Open sai-tiffin-service.jpg full size">
+        <img data-local-src="../public/images/sai-tiffin-service.jpg" data-dev-src="/images/sai-tiffin-service.jpg" alt="Sai Tiffin Service" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Sai Tiffin Service</h3>
+        <code>sai-tiffin-service.jpg</code><p>1204 × 925 · 216 KB</p>
+        <a class="open-link" href="../public/images/sai-tiffin-service.jpg" data-dev-href="/images/sai-tiffin-service.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sattu paratha counter sattu-paratha-counter.jpg on site">
+      <a class="photo-preview" href="../public/images/sattu-paratha-counter.jpg" data-dev-href="/images/sattu-paratha-counter.jpg" target="_blank" rel="noopener" aria-label="Open sattu-paratha-counter.jpg full size">
+        <img data-local-src="../public/images/sattu-paratha-counter.jpg" data-dev-src="/images/sattu-paratha-counter.jpg" alt="Sattu Paratha Counter" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Sattu Paratha Counter</h3>
+        <code>sattu-paratha-counter.jpg</code><p>1254 × 614 · 261 KB</p>
+        <a class="open-link" href="../public/images/sattu-paratha-counter.jpg" data-dev-href="/images/sattu-paratha-counter.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sattu paratha poster sattu-paratha-poster.jpg available">
+      <a class="photo-preview" href="../public/images/sattu-paratha-poster.jpg" data-dev-href="/images/sattu-paratha-poster.jpg" target="_blank" rel="noopener" aria-label="Open sattu-paratha-poster.jpg full size">
+        <img data-local-src="../public/images/sattu-paratha-poster.jpg" data-dev-src="/images/sattu-paratha-poster.jpg" alt="Sattu Paratha Poster" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Sattu Paratha Poster</h3>
+        <code>sattu-paratha-poster.jpg</code><p>1254 × 1254 · 380 KB</p>
+        <a class="open-link" href="../public/images/sattu-paratha-poster.jpg" data-dev-href="/images/sattu-paratha-poster.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="sattu paratha serving sattu-paratha-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/sattu-paratha-serving.jpg" data-dev-href="/images/sattu-paratha-serving.jpg" target="_blank" rel="noopener" aria-label="Open sattu-paratha-serving.jpg full size">
+        <img data-local-src="../public/images/sattu-paratha-serving.jpg" data-dev-src="/images/sattu-paratha-serving.jpg" alt="Sattu Paratha Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Sattu Paratha Serving</h3>
+        <code>sattu-paratha-serving.jpg</code><p>1079 × 689 · 239 KB</p>
+        <a class="open-link" href="../public/images/sattu-paratha-serving.jpg" data-dev-href="/images/sattu-paratha-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="satvik thali satvik-thali.jpg stock photo">
+      <a class="photo-preview" href="../public/images/satvik-thali.jpg" data-dev-href="/images/satvik-thali.jpg" target="_blank" rel="noopener" aria-label="Open satvik-thali.jpg full size">
+        <img data-local-src="../public/images/satvik-thali.jpg" data-dev-src="/images/satvik-thali.jpg" alt="Satvik Thali" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Satvik Thali</h3>
+        <code>satvik-thali.jpg</code><p>1400 × 1867 · 536 KB</p>
+        <a class="open-link" href="../public/images/satvik-thali.jpg" data-dev-href="/images/satvik-thali.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="shahi paneer serving shahi-paneer-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/shahi-paneer-serving.jpg" data-dev-href="/images/shahi-paneer-serving.jpg" target="_blank" rel="noopener" aria-label="Open shahi-paneer-serving.jpg full size">
+        <img data-local-src="../public/images/shahi-paneer-serving.jpg" data-dev-src="/images/shahi-paneer-serving.jpg" alt="Shahi Paneer Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Shahi Paneer Serving</h3>
+        <code>shahi-paneer-serving.jpg</code><p>618 × 611 · 188 KB</p>
+        <a class="open-link" href="../public/images/shahi-paneer-serving.jpg" data-dev-href="/images/shahi-paneer-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="social gathering serving social-gathering-serving.jpg available">
+      <a class="photo-preview" href="../public/images/social-gathering-serving.jpg" data-dev-href="/images/social-gathering-serving.jpg" target="_blank" rel="noopener" aria-label="Open social-gathering-serving.jpg full size">
+        <img data-local-src="../public/images/social-gathering-serving.jpg" data-dev-src="/images/social-gathering-serving.jpg" alt="Social Gathering Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Available</span><h3>Social Gathering Serving</h3>
+        <code>social-gathering-serving.jpg</code><p>553 × 250 · 77 KB</p>
+        <a class="open-link" href="../public/images/social-gathering-serving.jpg" data-dev-href="/images/social-gathering-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="special thali 240 serving special-thali-240-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/special-thali-240-serving.jpg" data-dev-href="/images/special-thali-240-serving.jpg" target="_blank" rel="noopener" aria-label="Open special-thali-240-serving.jpg full size">
+        <img data-local-src="../public/images/special-thali-240-serving.jpg" data-dev-src="/images/special-thali-240-serving.jpg" alt="Special Thali 240 Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Special Thali 240 Serving</h3>
+        <code>special-thali-240-serving.jpg</code><p>1686 × 933 · 593 KB</p>
+        <a class="open-link" href="../public/images/special-thali-240-serving.jpg" data-dev-href="/images/special-thali-240-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="veg biryani veg-biryani.jpg stock photo">
+      <a class="photo-preview" href="../public/images/veg-biryani.jpg" data-dev-href="/images/veg-biryani.jpg" target="_blank" rel="noopener" aria-label="Open veg-biryani.jpg full size">
+        <img data-local-src="../public/images/veg-biryani.jpg" data-dev-src="/images/veg-biryani.jpg" alt="Veg Biryani" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Stock photo</span><h3>Veg Biryani</h3>
+        <code>veg-biryani.jpg</code><p>1200 × 1800 · 182 KB</p>
+        <a class="open-link" href="../public/images/veg-biryani.jpg" data-dev-href="/images/veg-biryani.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="veg chowmein half serving veg-chowmein-half-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/veg-chowmein-half-serving.jpg" data-dev-href="/images/veg-chowmein-half-serving.jpg" target="_blank" rel="noopener" aria-label="Open veg-chowmein-half-serving.jpg full size">
+        <img data-local-src="../public/images/veg-chowmein-half-serving.jpg" data-dev-src="/images/veg-chowmein-half-serving.jpg" alt="Veg Chowmein Half Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Veg Chowmein Half Serving</h3>
+        <code>veg-chowmein-half-serving.jpg</code><p>340 × 672 · 117 KB</p>
+        <a class="open-link" href="../public/images/veg-chowmein-half-serving.jpg" data-dev-href="/images/veg-chowmein-half-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="veg manchurian rice serving veg-manchurian-rice-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/veg-manchurian-rice-serving.jpg" data-dev-href="/images/veg-manchurian-rice-serving.jpg" target="_blank" rel="noopener" aria-label="Open veg-manchurian-rice-serving.jpg full size">
+        <img data-local-src="../public/images/veg-manchurian-rice-serving.jpg" data-dev-src="/images/veg-manchurian-rice-serving.jpg" alt="Veg Manchurian Rice Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Veg Manchurian Rice Serving</h3>
+        <code>veg-manchurian-rice-serving.jpg</code><p>271 × 565 · 95 KB</p>
+        <a class="open-link" href="../public/images/veg-manchurian-rice-serving.jpg" data-dev-href="/images/veg-manchurian-rice-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="veg pulao serving veg-pulao-serving.jpg on site">
+      <a class="photo-preview" href="../public/images/veg-pulao-serving.jpg" data-dev-href="/images/veg-pulao-serving.jpg" target="_blank" rel="noopener" aria-label="Open veg-pulao-serving.jpg full size">
+        <img data-local-src="../public/images/veg-pulao-serving.jpg" data-dev-src="/images/veg-pulao-serving.jpg" alt="Veg Pulao Serving" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">On site</span><h3>Veg Pulao Serving</h3>
+        <code>veg-pulao-serving.jpg</code><p>505 × 526 · 95 KB</p>
+        <a class="open-link" href="../public/images/veg-pulao-serving.jpg" data-dev-href="/images/veg-pulao-serving.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article></div>
+    </section>
+<section class="group" aria-label="Your supplied originals">
+      <div class="group-heading"><h2>Your supplied originals <span>50</span></h2><p>Full files saved from this chat. Click to inspect or copy the original image.</p></div>
+      <div class="photo-grid"><article class="photo" data-search="01 gobi paratha 01-gobi-paratha.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/01-gobi-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/01-gobi-paratha.png" target="_blank" rel="noopener" aria-label="Open 01-gobi-paratha.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/01-gobi-paratha.png" data-dev-src="/resources/user-supplied/menu-dec-2026/01-gobi-paratha.png" alt="01 Gobi Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>01 Gobi Paratha</h3>
+        <code>01-gobi-paratha.png</code><p>1448 × 1086 · 2.5 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/01-gobi-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/01-gobi-paratha.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="02 chana paratha 02-chana-paratha.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/02-chana-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/02-chana-paratha.png" target="_blank" rel="noopener" aria-label="Open 02-chana-paratha.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/02-chana-paratha.png" data-dev-src="/resources/user-supplied/menu-dec-2026/02-chana-paratha.png" alt="02 Chana Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>02 Chana Paratha</h3>
+        <code>02-chana-paratha.png</code><p>1799 × 874 · 2.9 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/02-chana-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/02-chana-paratha.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="03 mixed thali bulk 03-mixed-thali-bulk.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/03-mixed-thali-bulk.png" data-dev-href="/resources/user-supplied/menu-dec-2026/03-mixed-thali-bulk.png" target="_blank" rel="noopener" aria-label="Open 03-mixed-thali-bulk.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/03-mixed-thali-bulk.png" data-dev-src="/resources/user-supplied/menu-dec-2026/03-mixed-thali-bulk.png" alt="03 Mixed Thali Bulk" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>03 Mixed Thali Bulk</h3>
+        <code>03-mixed-thali-bulk.png</code><p>1254 × 1254 · 2.4 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/03-mixed-thali-bulk.png" data-dev-href="/resources/user-supplied/menu-dec-2026/03-mixed-thali-bulk.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="04 aloo paratha 04-aloo-paratha.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/04-aloo-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/04-aloo-paratha.png" target="_blank" rel="noopener" aria-label="Open 04-aloo-paratha.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/04-aloo-paratha.png" data-dev-src="/resources/user-supplied/menu-dec-2026/04-aloo-paratha.png" alt="04 Aloo Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>04 Aloo Paratha</h3>
+        <code>04-aloo-paratha.png</code><p>725 × 1020 · 1.1 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/04-aloo-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/04-aloo-paratha.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="05 tiffin poster 05-tiffin-poster.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/05-tiffin-poster.png" data-dev-href="/resources/user-supplied/menu-dec-2026/05-tiffin-poster.png" target="_blank" rel="noopener" aria-label="Open 05-tiffin-poster.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/05-tiffin-poster.png" data-dev-src="/resources/user-supplied/menu-dec-2026/05-tiffin-poster.png" alt="05 Tiffin Poster" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>05 Tiffin Poster</h3>
+        <code>05-tiffin-poster.png</code><p>1254 × 1254 · 2.7 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/05-tiffin-poster.png" data-dev-href="/resources/user-supplied/menu-dec-2026/05-tiffin-poster.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="06 regular tiffin plate 06-regular-tiffin-plate.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/06-regular-tiffin-plate.png" data-dev-href="/resources/user-supplied/menu-dec-2026/06-regular-tiffin-plate.png" target="_blank" rel="noopener" aria-label="Open 06-regular-tiffin-plate.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/06-regular-tiffin-plate.png" data-dev-src="/resources/user-supplied/menu-dec-2026/06-regular-tiffin-plate.png" alt="06 Regular Tiffin Plate" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>06 Regular Tiffin Plate</h3>
+        <code>06-regular-tiffin-plate.png</code><p>1254 × 1254 · 2.8 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/06-regular-tiffin-plate.png" data-dev-href="/resources/user-supplied/menu-dec-2026/06-regular-tiffin-plate.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="07 paneer thali plate 07-paneer-thali-plate.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/07-paneer-thali-plate.png" data-dev-href="/resources/user-supplied/menu-dec-2026/07-paneer-thali-plate.png" target="_blank" rel="noopener" aria-label="Open 07-paneer-thali-plate.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/07-paneer-thali-plate.png" data-dev-src="/resources/user-supplied/menu-dec-2026/07-paneer-thali-plate.png" alt="07 Paneer Thali Plate" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>07 Paneer Thali Plate</h3>
+        <code>07-paneer-thali-plate.png</code><p>1254 × 1254 · 2.8 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/07-paneer-thali-plate.png" data-dev-href="/resources/user-supplied/menu-dec-2026/07-paneer-thali-plate.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="08 sattu paratha poster 08-sattu-paratha-poster.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/08-sattu-paratha-poster.png" data-dev-href="/resources/user-supplied/menu-dec-2026/08-sattu-paratha-poster.png" target="_blank" rel="noopener" aria-label="Open 08-sattu-paratha-poster.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/08-sattu-paratha-poster.png" data-dev-src="/resources/user-supplied/menu-dec-2026/08-sattu-paratha-poster.png" alt="08 Sattu Paratha Poster" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>08 Sattu Paratha Poster</h3>
+        <code>08-sattu-paratha-poster.png</code><p>1254 × 1254 · 2.3 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/08-sattu-paratha-poster.png" data-dev-href="/resources/user-supplied/menu-dec-2026/08-sattu-paratha-poster.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="09 pav bhaji bulk 09-pav-bhaji-bulk.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/09-pav-bhaji-bulk.png" data-dev-href="/resources/user-supplied/menu-dec-2026/09-pav-bhaji-bulk.png" target="_blank" rel="noopener" aria-label="Open 09-pav-bhaji-bulk.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/09-pav-bhaji-bulk.png" data-dev-src="/resources/user-supplied/menu-dec-2026/09-pav-bhaji-bulk.png" alt="09 Pav Bhaji Bulk" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>09 Pav Bhaji Bulk</h3>
+        <code>09-pav-bhaji-bulk.png</code><p>1672 × 941 · 2.8 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/09-pav-bhaji-bulk.png" data-dev-href="/resources/user-supplied/menu-dec-2026/09-pav-bhaji-bulk.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="10 paneer paratha poster 10-paneer-paratha-poster.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/10-paneer-paratha-poster.png" data-dev-href="/resources/user-supplied/menu-dec-2026/10-paneer-paratha-poster.png" target="_blank" rel="noopener" aria-label="Open 10-paneer-paratha-poster.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/10-paneer-paratha-poster.png" data-dev-src="/resources/user-supplied/menu-dec-2026/10-paneer-paratha-poster.png" alt="10 Paneer Paratha Poster" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>10 Paneer Paratha Poster</h3>
+        <code>10-paneer-paratha-poster.png</code><p>1254 × 1254 · 2.4 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/10-paneer-paratha-poster.png" data-dev-href="/resources/user-supplied/menu-dec-2026/10-paneer-paratha-poster.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="11 poori plate 11-poori-plate.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/11-poori-plate.png" data-dev-href="/resources/user-supplied/menu-dec-2026/11-poori-plate.png" target="_blank" rel="noopener" aria-label="Open 11-poori-plate.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/11-poori-plate.png" data-dev-src="/resources/user-supplied/menu-dec-2026/11-poori-plate.png" alt="11 Poori Plate" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>11 Poori Plate</h3>
+        <code>11-poori-plate.png</code><p>525 × 530 · 541 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/11-poori-plate.png" data-dev-href="/resources/user-supplied/menu-dec-2026/11-poori-plate.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="12 steel tiffin 12-steel-tiffin.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/12-steel-tiffin.png" data-dev-href="/resources/user-supplied/menu-dec-2026/12-steel-tiffin.png" target="_blank" rel="noopener" aria-label="Open 12-steel-tiffin.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/12-steel-tiffin.png" data-dev-src="/resources/user-supplied/menu-dec-2026/12-steel-tiffin.png" alt="12 Steel Tiffin" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>12 Steel Tiffin</h3>
+        <code>12-steel-tiffin.png</code><p>1086 × 1448 · 2.9 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/12-steel-tiffin.png" data-dev-href="/resources/user-supplied/menu-dec-2026/12-steel-tiffin.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="13 sabudana poori 13-sabudana-poori.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/13-sabudana-poori.png" data-dev-href="/resources/user-supplied/menu-dec-2026/13-sabudana-poori.png" target="_blank" rel="noopener" aria-label="Open 13-sabudana-poori.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/13-sabudana-poori.png" data-dev-src="/resources/user-supplied/menu-dec-2026/13-sabudana-poori.png" alt="13 Sabudana Poori" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>13 Sabudana Poori</h3>
+        <code>13-sabudana-poori.png</code><p>932 × 525 · 816 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/13-sabudana-poori.png" data-dev-href="/resources/user-supplied/menu-dec-2026/13-sabudana-poori.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="14 bulk packed meals 14-bulk-packed-meals.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/14-bulk-packed-meals.png" data-dev-href="/resources/user-supplied/menu-dec-2026/14-bulk-packed-meals.png" target="_blank" rel="noopener" aria-label="Open 14-bulk-packed-meals.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/14-bulk-packed-meals.png" data-dev-src="/resources/user-supplied/menu-dec-2026/14-bulk-packed-meals.png" alt="14 Bulk Packed Meals" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>14 Bulk Packed Meals</h3>
+        <code>14-bulk-packed-meals.png</code><p>711 × 485 · 683 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/14-bulk-packed-meals.png" data-dev-href="/resources/user-supplied/menu-dec-2026/14-bulk-packed-meals.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="15 hero tiffin 15-hero-tiffin.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/15-hero-tiffin.png" data-dev-href="/resources/user-supplied/menu-dec-2026/15-hero-tiffin.png" target="_blank" rel="noopener" aria-label="Open 15-hero-tiffin.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/15-hero-tiffin.png" data-dev-src="/resources/user-supplied/menu-dec-2026/15-hero-tiffin.png" alt="15 Hero Tiffin" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>15 Hero Tiffin</h3>
+        <code>15-hero-tiffin.png</code><p>1086 × 1255 · 2.4 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/15-hero-tiffin.png" data-dev-href="/resources/user-supplied/menu-dec-2026/15-hero-tiffin.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="16 chana dal paratha 16-chana-dal-paratha.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/16-chana-dal-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/16-chana-dal-paratha.png" target="_blank" rel="noopener" aria-label="Open 16-chana-dal-paratha.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/16-chana-dal-paratha.png" data-dev-src="/resources/user-supplied/menu-dec-2026/16-chana-dal-paratha.png" alt="16 Chana Dal Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>16 Chana Dal Paratha</h3>
+        <code>16-chana-dal-paratha.png</code><p>440 × 535 · 449 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/16-chana-dal-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/16-chana-dal-paratha.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="17 special thali 240 17-special-thali-240.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/17-special-thali-240.png" data-dev-href="/resources/user-supplied/menu-dec-2026/17-special-thali-240.png" target="_blank" rel="noopener" aria-label="Open 17-special-thali-240.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/17-special-thali-240.png" data-dev-src="/resources/user-supplied/menu-dec-2026/17-special-thali-240.png" alt="17 Special Thali 240" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>17 Special Thali 240</h3>
+        <code>17-special-thali-240.png</code><p>1686 × 933 · 2.9 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/17-special-thali-240.png" data-dev-href="/resources/user-supplied/menu-dec-2026/17-special-thali-240.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="18 laccha paratha 18-laccha-paratha.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/18-laccha-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/18-laccha-paratha.png" target="_blank" rel="noopener" aria-label="Open 18-laccha-paratha.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/18-laccha-paratha.png" data-dev-src="/resources/user-supplied/menu-dec-2026/18-laccha-paratha.png" alt="18 Laccha Paratha" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>18 Laccha Paratha</h3>
+        <code>18-laccha-paratha.png</code><p>450 × 548 · 534 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/18-laccha-paratha.png" data-dev-href="/resources/user-supplied/menu-dec-2026/18-laccha-paratha.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="19 laccha paratha sabzi 19-laccha-paratha-sabzi.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/19-laccha-paratha-sabzi.png" data-dev-href="/resources/user-supplied/menu-dec-2026/19-laccha-paratha-sabzi.png" target="_blank" rel="noopener" aria-label="Open 19-laccha-paratha-sabzi.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/19-laccha-paratha-sabzi.png" data-dev-src="/resources/user-supplied/menu-dec-2026/19-laccha-paratha-sabzi.png" alt="19 Laccha Paratha Sabzi" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>19 Laccha Paratha Sabzi</h3>
+        <code>19-laccha-paratha-sabzi.png</code><p>1136 × 1385 · 2.9 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/19-laccha-paratha-sabzi.png" data-dev-href="/resources/user-supplied/menu-dec-2026/19-laccha-paratha-sabzi.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="20 aloo paratha raita 20-aloo-paratha-raita.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/20-aloo-paratha-raita.png" data-dev-href="/resources/user-supplied/menu-dec-2026/20-aloo-paratha-raita.png" target="_blank" rel="noopener" aria-label="Open 20-aloo-paratha-raita.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/20-aloo-paratha-raita.png" data-dev-src="/resources/user-supplied/menu-dec-2026/20-aloo-paratha-raita.png" alt="20 Aloo Paratha Raita" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>20 Aloo Paratha Raita</h3>
+        <code>20-aloo-paratha-raita.png</code><p>1178 × 1335 · 2.8 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/20-aloo-paratha-raita.png" data-dev-href="/resources/user-supplied/menu-dec-2026/20-aloo-paratha-raita.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="21 paneer paratha gravy 21-paneer-paratha-gravy.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/21-paneer-paratha-gravy.png" data-dev-href="/resources/user-supplied/menu-dec-2026/21-paneer-paratha-gravy.png" target="_blank" rel="noopener" aria-label="Open 21-paneer-paratha-gravy.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/21-paneer-paratha-gravy.png" data-dev-src="/resources/user-supplied/menu-dec-2026/21-paneer-paratha-gravy.png" alt="21 Paneer Paratha Gravy" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>21 Paneer Paratha Gravy</h3>
+        <code>21-paneer-paratha-gravy.png</code><p>1668 × 943 · 2.8 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/21-paneer-paratha-gravy.png" data-dev-href="/resources/user-supplied/menu-dec-2026/21-paneer-paratha-gravy.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="22 bulk thali 22-bulk-thali.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/22-bulk-thali.png" data-dev-href="/resources/user-supplied/menu-dec-2026/22-bulk-thali.png" target="_blank" rel="noopener" aria-label="Open 22-bulk-thali.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/22-bulk-thali.png" data-dev-src="/resources/user-supplied/menu-dec-2026/22-bulk-thali.png" alt="22 Bulk Thali" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>22 Bulk Thali</h3>
+        <code>22-bulk-thali.png</code><p>856 × 1837 · 3.1 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/22-bulk-thali.png" data-dev-href="/resources/user-supplied/menu-dec-2026/22-bulk-thali.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="23 bulk party trays 23-bulk-party-trays.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/23-bulk-party-trays.png" data-dev-href="/resources/user-supplied/menu-dec-2026/23-bulk-party-trays.png" target="_blank" rel="noopener" aria-label="Open 23-bulk-party-trays.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/23-bulk-party-trays.png" data-dev-src="/resources/user-supplied/menu-dec-2026/23-bulk-party-trays.png" alt="23 Bulk Party Trays" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>23 Bulk Party Trays</h3>
+        <code>23-bulk-party-trays.png</code><p>840 × 1871 · 2.7 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/23-bulk-party-trays.png" data-dev-href="/resources/user-supplied/menu-dec-2026/23-bulk-party-trays.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="24 kadhi rice 24-kadhi-rice.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/24-kadhi-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/24-kadhi-rice.png" target="_blank" rel="noopener" aria-label="Open 24-kadhi-rice.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/24-kadhi-rice.png" data-dev-src="/resources/user-supplied/menu-dec-2026/24-kadhi-rice.png" alt="24 Kadhi Rice" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>24 Kadhi Rice</h3>
+        <code>24-kadhi-rice.png</code><p>507 × 495 · 387 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/24-kadhi-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/24-kadhi-rice.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="25 rajma rice sweet 25-rajma-rice-sweet.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/25-rajma-rice-sweet.png" data-dev-href="/resources/user-supplied/menu-dec-2026/25-rajma-rice-sweet.png" target="_blank" rel="noopener" aria-label="Open 25-rajma-rice-sweet.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/25-rajma-rice-sweet.png" data-dev-src="/resources/user-supplied/menu-dec-2026/25-rajma-rice-sweet.png" alt="25 Rajma Rice Sweet" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>25 Rajma Rice Sweet</h3>
+        <code>25-rajma-rice-sweet.png</code><p>580 × 513 · 585 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/25-rajma-rice-sweet.png" data-dev-href="/resources/user-supplied/menu-dec-2026/25-rajma-rice-sweet.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="26 chole rice sweet 26-chole-rice-sweet.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/26-chole-rice-sweet.png" data-dev-href="/resources/user-supplied/menu-dec-2026/26-chole-rice-sweet.png" target="_blank" rel="noopener" aria-label="Open 26-chole-rice-sweet.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/26-chole-rice-sweet.png" data-dev-src="/resources/user-supplied/menu-dec-2026/26-chole-rice-sweet.png" alt="26 Chole Rice Sweet" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>26 Chole Rice Sweet</h3>
+        <code>26-chole-rice-sweet.png</code><p>1333 × 1180 · 2.8 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/26-chole-rice-sweet.png" data-dev-href="/resources/user-supplied/menu-dec-2026/26-chole-rice-sweet.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="27 paneer manchurian fried rice 27-paneer-manchurian-fried-rice.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/27-paneer-manchurian-fried-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/27-paneer-manchurian-fried-rice.png" target="_blank" rel="noopener" aria-label="Open 27-paneer-manchurian-fried-rice.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/27-paneer-manchurian-fried-rice.png" data-dev-src="/resources/user-supplied/menu-dec-2026/27-paneer-manchurian-fried-rice.png" alt="27 Paneer Manchurian Fried Rice" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>27 Paneer Manchurian Fried Rice</h3>
+        <code>27-paneer-manchurian-fried-rice.png</code><p>446 × 813 · 758 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/27-paneer-manchurian-fried-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/27-paneer-manchurian-fried-rice.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="28 poori sabzi 28-poori-sabzi.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/28-poori-sabzi.png" data-dev-href="/resources/user-supplied/menu-dec-2026/28-poori-sabzi.png" target="_blank" rel="noopener" aria-label="Open 28-poori-sabzi.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/28-poori-sabzi.png" data-dev-src="/resources/user-supplied/menu-dec-2026/28-poori-sabzi.png" alt="28 Poori Sabzi" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>28 Poori Sabzi</h3>
+        <code>28-poori-sabzi.png</code><p>525 × 530 · 528 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/28-poori-sabzi.png" data-dev-href="/resources/user-supplied/menu-dec-2026/28-poori-sabzi.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="29 fried dal fara 29-fried-dal-fara.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/29-fried-dal-fara.png" data-dev-href="/resources/user-supplied/menu-dec-2026/29-fried-dal-fara.png" target="_blank" rel="noopener" aria-label="Open 29-fried-dal-fara.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/29-fried-dal-fara.png" data-dev-src="/resources/user-supplied/menu-dec-2026/29-fried-dal-fara.png" alt="29 Fried Dal Fara" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>29 Fried Dal Fara</h3>
+        <code>29-fried-dal-fara.png</code><p>1668 × 943 · 2.9 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/29-fried-dal-fara.png" data-dev-href="/resources/user-supplied/menu-dec-2026/29-fried-dal-fara.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="30 veg manchurian rice 30-veg-manchurian-rice.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/30-veg-manchurian-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/30-veg-manchurian-rice.png" target="_blank" rel="noopener" aria-label="Open 30-veg-manchurian-rice.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/30-veg-manchurian-rice.png" data-dev-src="/resources/user-supplied/menu-dec-2026/30-veg-manchurian-rice.png" alt="30 Veg Manchurian Rice" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>30 Veg Manchurian Rice</h3>
+        <code>30-veg-manchurian-rice.png</code><p>271 × 565 · 352 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/30-veg-manchurian-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/30-veg-manchurian-rice.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="31 boondi raita 31-boondi-raita.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/31-boondi-raita.png" data-dev-href="/resources/user-supplied/menu-dec-2026/31-boondi-raita.png" target="_blank" rel="noopener" aria-label="Open 31-boondi-raita.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/31-boondi-raita.png" data-dev-src="/resources/user-supplied/menu-dec-2026/31-boondi-raita.png" alt="31 Boondi Raita" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>31 Boondi Raita</h3>
+        <code>31-boondi-raita.png</code><p>191 × 172 · 77 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/31-boondi-raita.png" data-dev-href="/resources/user-supplied/menu-dec-2026/31-boondi-raita.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="32 dal tadka 32-dal-tadka.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/32-dal-tadka.png" data-dev-href="/resources/user-supplied/menu-dec-2026/32-dal-tadka.png" target="_blank" rel="noopener" aria-label="Open 32-dal-tadka.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/32-dal-tadka.png" data-dev-src="/resources/user-supplied/menu-dec-2026/32-dal-tadka.png" alt="32 Dal Tadka" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>32 Dal Tadka</h3>
+        <code>32-dal-tadka.png</code><p>360 × 278 · 223 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/32-dal-tadka.png" data-dev-href="/resources/user-supplied/menu-dec-2026/32-dal-tadka.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="33 veg chowmein half 33-veg-chowmein-half.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/33-veg-chowmein-half.png" data-dev-href="/resources/user-supplied/menu-dec-2026/33-veg-chowmein-half.png" target="_blank" rel="noopener" aria-label="Open 33-veg-chowmein-half.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/33-veg-chowmein-half.png" data-dev-src="/resources/user-supplied/menu-dec-2026/33-veg-chowmein-half.png" alt="33 Veg Chowmein Half" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>33 Veg Chowmein Half</h3>
+        <code>33-veg-chowmein-half.png</code><p>340 × 672 · 479 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/33-veg-chowmein-half.png" data-dev-href="/resources/user-supplied/menu-dec-2026/33-veg-chowmein-half.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="34 fried rice half 34-fried-rice-half.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/34-fried-rice-half.png" data-dev-href="/resources/user-supplied/menu-dec-2026/34-fried-rice-half.png" target="_blank" rel="noopener" aria-label="Open 34-fried-rice-half.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/34-fried-rice-half.png" data-dev-src="/resources/user-supplied/menu-dec-2026/34-fried-rice-half.png" alt="34 Fried Rice Half" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>34 Fried Rice Half</h3>
+        <code>34-fried-rice-half.png</code><p>350 × 662 · 481 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/34-fried-rice-half.png" data-dev-href="/resources/user-supplied/menu-dec-2026/34-fried-rice-half.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="35 veg pulao 35-veg-pulao.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/35-veg-pulao.png" data-dev-href="/resources/user-supplied/menu-dec-2026/35-veg-pulao.png" target="_blank" rel="noopener" aria-label="Open 35-veg-pulao.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/35-veg-pulao.png" data-dev-src="/resources/user-supplied/menu-dec-2026/35-veg-pulao.png" alt="35 Veg Pulao" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>35 Veg Pulao</h3>
+        <code>35-veg-pulao.png</code><p>505 × 526 · 515 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/35-veg-pulao.png" data-dev-href="/resources/user-supplied/menu-dec-2026/35-veg-pulao.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="36 matar pulao 36-matar-pulao.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/36-matar-pulao.png" data-dev-href="/resources/user-supplied/menu-dec-2026/36-matar-pulao.png" target="_blank" rel="noopener" aria-label="Open 36-matar-pulao.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/36-matar-pulao.png" data-dev-src="/resources/user-supplied/menu-dec-2026/36-matar-pulao.png" alt="36 Matar Pulao" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>36 Matar Pulao</h3>
+        <code>36-matar-pulao.png</code><p>490 × 482 · 493 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/36-matar-pulao.png" data-dev-href="/resources/user-supplied/menu-dec-2026/36-matar-pulao.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="37 jeera rice 37-jeera-rice.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/37-jeera-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/37-jeera-rice.png" target="_blank" rel="noopener" aria-label="Open 37-jeera-rice.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/37-jeera-rice.png" data-dev-src="/resources/user-supplied/menu-dec-2026/37-jeera-rice.png" alt="37 Jeera Rice" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>37 Jeera Rice</h3>
+        <code>37-jeera-rice.png</code><p>552 × 532 · 484 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/37-jeera-rice.png" data-dev-href="/resources/user-supplied/menu-dec-2026/37-jeera-rice.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="38 matar paneer 38-matar-paneer.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/38-matar-paneer.png" data-dev-href="/resources/user-supplied/menu-dec-2026/38-matar-paneer.png" target="_blank" rel="noopener" aria-label="Open 38-matar-paneer.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/38-matar-paneer.png" data-dev-src="/resources/user-supplied/menu-dec-2026/38-matar-paneer.png" alt="38 Matar Paneer" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>38 Matar Paneer</h3>
+        <code>38-matar-paneer.png</code><p>381 × 660 · 519 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/38-matar-paneer.png" data-dev-href="/resources/user-supplied/menu-dec-2026/38-matar-paneer.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="39 shahi paneer 39-shahi-paneer.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/39-shahi-paneer.png" data-dev-href="/resources/user-supplied/menu-dec-2026/39-shahi-paneer.png" target="_blank" rel="noopener" aria-label="Open 39-shahi-paneer.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/39-shahi-paneer.png" data-dev-src="/resources/user-supplied/menu-dec-2026/39-shahi-paneer.png" alt="39 Shahi Paneer" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>39 Shahi Paneer</h3>
+        <code>39-shahi-paneer.png</code><p>618 × 611 · 778 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/39-shahi-paneer.png" data-dev-href="/resources/user-supplied/menu-dec-2026/39-shahi-paneer.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="40 fruit curd 40-fruit-curd.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/40-fruit-curd.png" data-dev-href="/resources/user-supplied/menu-dec-2026/40-fruit-curd.png" target="_blank" rel="noopener" aria-label="Open 40-fruit-curd.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/40-fruit-curd.png" data-dev-src="/resources/user-supplied/menu-dec-2026/40-fruit-curd.png" alt="40 Fruit Curd" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>40 Fruit Curd</h3>
+        <code>40-fruit-curd.png</code><p>501 × 607 · 595 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/40-fruit-curd.png" data-dev-href="/resources/user-supplied/menu-dec-2026/40-fruit-curd.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="41 shahi paneer confirmation 41-shahi-paneer-confirmation.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/41-shahi-paneer-confirmation.png" data-dev-href="/resources/user-supplied/menu-dec-2026/41-shahi-paneer-confirmation.png" target="_blank" rel="noopener" aria-label="Open 41-shahi-paneer-confirmation.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/41-shahi-paneer-confirmation.png" data-dev-src="/resources/user-supplied/menu-dec-2026/41-shahi-paneer-confirmation.png" alt="41 Shahi Paneer Confirmation" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>41 Shahi Paneer Confirmation</h3>
+        <code>41-shahi-paneer-confirmation.png</code><p>618 × 611 · 764 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/41-shahi-paneer-confirmation.png" data-dev-href="/resources/user-supplied/menu-dec-2026/41-shahi-paneer-confirmation.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="42 paneer butter masala 42-paneer-butter-masala.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/42-paneer-butter-masala.png" data-dev-href="/resources/user-supplied/menu-dec-2026/42-paneer-butter-masala.png" target="_blank" rel="noopener" aria-label="Open 42-paneer-butter-masala.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/42-paneer-butter-masala.png" data-dev-src="/resources/user-supplied/menu-dec-2026/42-paneer-butter-masala.png" alt="42 Paneer Butter Masala" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>42 Paneer Butter Masala</h3>
+        <code>42-paneer-butter-masala.png</code><p>358 × 642 · 508 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/42-paneer-butter-masala.png" data-dev-href="/resources/user-supplied/menu-dec-2026/42-paneer-butter-masala.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="43 chole rice sweet corrected 43-chole-rice-sweet-corrected.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/43-chole-rice-sweet-corrected.png" data-dev-href="/resources/user-supplied/menu-dec-2026/43-chole-rice-sweet-corrected.png" target="_blank" rel="noopener" aria-label="Open 43-chole-rice-sweet-corrected.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/43-chole-rice-sweet-corrected.png" data-dev-src="/resources/user-supplied/menu-dec-2026/43-chole-rice-sweet-corrected.png" alt="43 Chole Rice Sweet Corrected" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>43 Chole Rice Sweet Corrected</h3>
+        <code>43-chole-rice-sweet-corrected.png</code><p>497 × 527 · 537 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/43-chole-rice-sweet-corrected.png" data-dev-href="/resources/user-supplied/menu-dec-2026/43-chole-rice-sweet-corrected.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="44 aloo paratha curd 44-aloo-paratha-curd.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/44-aloo-paratha-curd.png" data-dev-href="/resources/user-supplied/menu-dec-2026/44-aloo-paratha-curd.png" target="_blank" rel="noopener" aria-label="Open 44-aloo-paratha-curd.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/44-aloo-paratha-curd.png" data-dev-src="/resources/user-supplied/menu-dec-2026/44-aloo-paratha-curd.png" alt="44 Aloo Paratha Curd" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>44 Aloo Paratha Curd</h3>
+        <code>44-aloo-paratha-curd.png</code><p>1178 × 1335 · 2.6 MB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/44-aloo-paratha-curd.png" data-dev-href="/resources/user-supplied/menu-dec-2026/44-aloo-paratha-curd.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="45 party thali 45-party-thali.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/45-party-thali.png" data-dev-href="/resources/user-supplied/menu-dec-2026/45-party-thali.png" target="_blank" rel="noopener" aria-label="Open 45-party-thali.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/45-party-thali.png" data-dev-src="/resources/user-supplied/menu-dec-2026/45-party-thali.png" alt="45 Party Thali" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>45 Party Thali</h3>
+        <code>45-party-thali.png</code><p>907 × 535 · 969 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/45-party-thali.png" data-dev-href="/resources/user-supplied/menu-dec-2026/45-party-thali.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="46 regular tiffin two meals 46-regular-tiffin-two-meals.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/menu-dec-2026/46-regular-tiffin-two-meals.png" data-dev-href="/resources/user-supplied/menu-dec-2026/46-regular-tiffin-two-meals.png" target="_blank" rel="noopener" aria-label="Open 46-regular-tiffin-two-meals.png full size">
+        <img data-local-src="../resources/user-supplied/menu-dec-2026/46-regular-tiffin-two-meals.png" data-dev-src="/resources/user-supplied/menu-dec-2026/46-regular-tiffin-two-meals.png" alt="46 Regular Tiffin Two Meals" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>46 Regular Tiffin Two Meals</h3>
+        <code>46-regular-tiffin-two-meals.png</code><p>695 × 502 · 648 KB</p>
+        <a class="open-link" href="../resources/user-supplied/menu-dec-2026/46-regular-tiffin-two-meals.png" data-dev-href="/resources/user-supplied/menu-dec-2026/46-regular-tiffin-two-meals.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set beige original tray-set-beige-original.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/tray-set-beige-original.png" data-dev-href="/resources/user-supplied/tray-set-beige-original.png" target="_blank" rel="noopener" aria-label="Open tray-set-beige-original.png full size">
+        <img data-local-src="../resources/user-supplied/tray-set-beige-original.png" data-dev-src="/resources/user-supplied/tray-set-beige-original.png" alt="Tray Set Beige Original" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>Tray Set Beige Original</h3>
+        <code>tray-set-beige-original.png</code><p>1254 × 1254 · 3.3 MB</p>
+        <a class="open-link" href="../resources/user-supplied/tray-set-beige-original.png" data-dev-href="/resources/user-supplied/tray-set-beige-original.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set kitchen original tray-set-kitchen-original.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/tray-set-kitchen-original.png" data-dev-href="/resources/user-supplied/tray-set-kitchen-original.png" target="_blank" rel="noopener" aria-label="Open tray-set-kitchen-original.png full size">
+        <img data-local-src="../resources/user-supplied/tray-set-kitchen-original.png" data-dev-src="/resources/user-supplied/tray-set-kitchen-original.png" alt="Tray Set Kitchen Original" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>Tray Set Kitchen Original</h3>
+        <code>tray-set-kitchen-original.png</code><p>1086 × 1448 · 3.1 MB</p>
+        <a class="open-link" href="../resources/user-supplied/tray-set-kitchen-original.png" data-dev-href="/resources/user-supplied/tray-set-kitchen-original.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set paneer original tray-set-paneer-original.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/tray-set-paneer-original.png" data-dev-href="/resources/user-supplied/tray-set-paneer-original.png" target="_blank" rel="noopener" aria-label="Open tray-set-paneer-original.png full size">
+        <img data-local-src="../resources/user-supplied/tray-set-paneer-original.png" data-dev-src="/resources/user-supplied/tray-set-paneer-original.png" alt="Tray Set Paneer Original" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>Tray Set Paneer Original</h3>
+        <code>tray-set-paneer-original.png</code><p>553 × 250 · 325 KB</p>
+        <a class="open-link" href="../resources/user-supplied/tray-set-paneer-original.png" data-dev-href="/resources/user-supplied/tray-set-paneer-original.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set wide original tray-set-wide-original.png supplied original">
+      <a class="photo-preview" href="../resources/user-supplied/tray-set-wide-original.png" data-dev-href="/resources/user-supplied/tray-set-wide-original.png" target="_blank" rel="noopener" aria-label="Open tray-set-wide-original.png full size">
+        <img data-local-src="../resources/user-supplied/tray-set-wide-original.png" data-dev-src="/resources/user-supplied/tray-set-wide-original.png" alt="Tray Set Wide Original" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Supplied original</span><h3>Tray Set Wide Original</h3>
+        <code>tray-set-wide-original.png</code><p>750 × 572 · 909 KB</p>
+        <a class="open-link" href="../resources/user-supplied/tray-set-wide-original.png" data-dev-href="/resources/user-supplied/tray-set-wide-original.png" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article></div>
+    </section>
+<section class="group" aria-label="Business listing originals">
+      <div class="group-heading"><h2>Business listing originals <span>4</span></h2><p>Original files retained from the Sai Saubhagya listing and reference collection.</p></div>
+      <div class="photo-grid"><article class="photo" data-search="customer open meal customer-open-meal.jpg listing original">
+      <a class="photo-preview" href="../resources/listing-references/customer-open-meal.jpg" data-dev-href="/resources/listing-references/customer-open-meal.jpg" target="_blank" rel="noopener" aria-label="Open customer-open-meal.jpg full size">
+        <img data-local-src="../resources/listing-references/customer-open-meal.jpg" data-dev-src="/resources/listing-references/customer-open-meal.jpg" alt="Customer Open Meal" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Listing original</span><h3>Customer Open Meal</h3>
+        <code>customer-open-meal.jpg</code><p>1024 × 768 · 83 KB</p>
+        <a class="open-link" href="../resources/listing-references/customer-open-meal.jpg" data-dev-href="/resources/listing-references/customer-open-meal.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="owner gobi poster owner-gobi-poster.jpg listing original">
+      <a class="photo-preview" href="../resources/listing-references/owner-gobi-poster.jpg" data-dev-href="/resources/listing-references/owner-gobi-poster.jpg" target="_blank" rel="noopener" aria-label="Open owner-gobi-poster.jpg full size">
+        <img data-local-src="../resources/listing-references/owner-gobi-poster.jpg" data-dev-src="/resources/listing-references/owner-gobi-poster.jpg" alt="Owner Gobi Poster" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Listing original</span><h3>Owner Gobi Poster</h3>
+        <code>owner-gobi-poster.jpg</code><p>1080 × 1080 · 120 KB</p>
+        <a class="open-link" href="../resources/listing-references/owner-gobi-poster.jpg" data-dev-href="/resources/listing-references/owner-gobi-poster.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="owner paratha plate owner-paratha-plate.jpg listing original">
+      <a class="photo-preview" href="../resources/listing-references/owner-paratha-plate.jpg" data-dev-href="/resources/listing-references/owner-paratha-plate.jpg" target="_blank" rel="noopener" aria-label="Open owner-paratha-plate.jpg full size">
+        <img data-local-src="../resources/listing-references/owner-paratha-plate.jpg" data-dev-src="/resources/listing-references/owner-paratha-plate.jpg" alt="Owner Paratha Plate" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Listing original</span><h3>Owner Paratha Plate</h3>
+        <code>owner-paratha-plate.jpg</code><p>1600 × 899 · 116 KB</p>
+        <a class="open-link" href="../resources/listing-references/owner-paratha-plate.jpg" data-dev-href="/resources/listing-references/owner-paratha-plate.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="owner tiffins owner-tiffins.jpg listing original">
+      <a class="photo-preview" href="../resources/listing-references/owner-tiffins.jpg" data-dev-href="/resources/listing-references/owner-tiffins.jpg" target="_blank" rel="noopener" aria-label="Open owner-tiffins.jpg full size">
+        <img data-local-src="../resources/listing-references/owner-tiffins.jpg" data-dev-src="/resources/listing-references/owner-tiffins.jpg" alt="Owner Tiffins" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Listing original</span><h3>Owner Tiffins</h3>
+        <code>owner-tiffins.jpg</code><p>1204 × 1600 · 136 KB</p>
+        <a class="open-link" href="../resources/listing-references/owner-tiffins.jpg" data-dev-href="/resources/listing-references/owner-tiffins.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article></div>
+    </section>
+<section class="group" aria-label="Alternate tray crops">
+      <div class="group-heading"><h2>Alternate tray crops <span>4</span></h2><p>Earlier comparison crops. These are options, not four different meals.</p></div>
+      <div class="photo-grid"><article class="photo" data-search="tray set beige review tray-set-beige-review.jpg alternate crop">
+      <a class="photo-preview" href="../public/images/candidates/tray-set-beige-review.jpg" data-dev-href="/images/candidates/tray-set-beige-review.jpg" target="_blank" rel="noopener" aria-label="Open tray-set-beige-review.jpg full size">
+        <img data-local-src="../public/images/candidates/tray-set-beige-review.jpg" data-dev-src="/images/candidates/tray-set-beige-review.jpg" alt="Tray Set Beige Review" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Alternate crop</span><h3>Tray Set Beige Review</h3>
+        <code>tray-set-beige-review.jpg</code><p>960 × 785 · 310 KB</p>
+        <a class="open-link" href="../public/images/candidates/tray-set-beige-review.jpg" data-dev-href="/images/candidates/tray-set-beige-review.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set kitchen review tray-set-kitchen-review.jpg alternate crop">
+      <a class="photo-preview" href="../public/images/candidates/tray-set-kitchen-review.jpg" data-dev-href="/images/candidates/tray-set-kitchen-review.jpg" target="_blank" rel="noopener" aria-label="Open tray-set-kitchen-review.jpg full size">
+        <img data-local-src="../public/images/candidates/tray-set-kitchen-review.jpg" data-dev-src="/images/candidates/tray-set-kitchen-review.jpg" alt="Tray Set Kitchen Review" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Alternate crop</span><h3>Tray Set Kitchen Review</h3>
+        <code>tray-set-kitchen-review.jpg</code><p>540 × 450 · 88 KB</p>
+        <a class="open-link" href="../public/images/candidates/tray-set-kitchen-review.jpg" data-dev-href="/images/candidates/tray-set-kitchen-review.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set paneer review tray-set-paneer-review.jpg alternate crop">
+      <a class="photo-preview" href="../public/images/candidates/tray-set-paneer-review.jpg" data-dev-href="/images/candidates/tray-set-paneer-review.jpg" target="_blank" rel="noopener" aria-label="Open tray-set-paneer-review.jpg full size">
+        <img data-local-src="../public/images/candidates/tray-set-paneer-review.jpg" data-dev-src="/images/candidates/tray-set-paneer-review.jpg" alt="Tray Set Paneer Review" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Alternate crop</span><h3>Tray Set Paneer Review</h3>
+        <code>tray-set-paneer-review.jpg</code><p>553 × 250 · 77 KB</p>
+        <a class="open-link" href="../public/images/candidates/tray-set-paneer-review.jpg" data-dev-href="/images/candidates/tray-set-paneer-review.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="tray set wide review tray-set-wide-review.jpg alternate crop">
+      <a class="photo-preview" href="../public/images/candidates/tray-set-wide-review.jpg" data-dev-href="/images/candidates/tray-set-wide-review.jpg" target="_blank" rel="noopener" aria-label="Open tray-set-wide-review.jpg full size">
+        <img data-local-src="../public/images/candidates/tray-set-wide-review.jpg" data-dev-src="/images/candidates/tray-set-wide-review.jpg" alt="Tray Set Wide Review" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Alternate crop</span><h3>Tray Set Wide Review</h3>
+        <code>tray-set-wide-review.jpg</code><p>750 × 572 · 190 KB</p>
+        <a class="open-link" href="../public/images/candidates/tray-set-wide-review.jpg" data-dev-href="/images/candidates/tray-set-wide-review.jpg" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article></div>
+    </section>
+<section class="group" aria-label="Handoff artwork">
+      <div class="group-heading"><h2>Handoff artwork <span>4</span></h2><p>Still assets for the scroll animation; these are separate from food photography.</p></div>
+      <div class="photo-grid"><article class="photo" data-search="handover giver open handover-giver-open.webp animation artwork">
+      <a class="photo-preview" href="../public/images/handover-giver-open.webp" data-dev-href="/images/handover-giver-open.webp" target="_blank" rel="noopener" aria-label="Open handover-giver-open.webp full size">
+        <img data-local-src="../public/images/handover-giver-open.webp" data-dev-src="/images/handover-giver-open.webp" alt="Handover Giver Open" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Animation artwork</span><h3>Handover Giver Open</h3>
+        <code>handover-giver-open.webp</code><p>1200 × 395 · 55 KB</p>
+        <a class="open-link" href="../public/images/handover-giver-open.webp" data-dev-href="/images/handover-giver-open.webp" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="handover giver handover-giver.webp animation artwork">
+      <a class="photo-preview" href="../public/images/handover-giver.webp" data-dev-href="/images/handover-giver.webp" target="_blank" rel="noopener" aria-label="Open handover-giver.webp full size">
+        <img data-local-src="../public/images/handover-giver.webp" data-dev-src="/images/handover-giver.webp" alt="Handover Giver" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Animation artwork</span><h3>Handover Giver</h3>
+        <code>handover-giver.webp</code><p>1200 × 385 · 48 KB</p>
+        <a class="open-link" href="../public/images/handover-giver.webp" data-dev-href="/images/handover-giver.webp" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="handover receiver open handover-receiver-open.webp animation artwork">
+      <a class="photo-preview" href="../public/images/handover-receiver-open.webp" data-dev-href="/images/handover-receiver-open.webp" target="_blank" rel="noopener" aria-label="Open handover-receiver-open.webp full size">
+        <img data-local-src="../public/images/handover-receiver-open.webp" data-dev-src="/images/handover-receiver-open.webp" alt="Handover Receiver Open" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Animation artwork</span><h3>Handover Receiver Open</h3>
+        <code>handover-receiver-open.webp</code><p>1200 × 511 · 55 KB</p>
+        <a class="open-link" href="../public/images/handover-receiver-open.webp" data-dev-href="/images/handover-receiver-open.webp" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article>
+<article class="photo" data-search="handover receiver handover-receiver.webp animation artwork">
+      <a class="photo-preview" href="../public/images/handover-receiver.webp" data-dev-href="/images/handover-receiver.webp" target="_blank" rel="noopener" aria-label="Open handover-receiver.webp full size">
+        <img data-local-src="../public/images/handover-receiver.webp" data-dev-src="/images/handover-receiver.webp" alt="Handover Receiver" loading="lazy" decoding="async">
+      </a>
+      <div class="photo-info"><span class="status">Animation artwork</span><h3>Handover Receiver</h3>
+        <code>handover-receiver.webp</code><p>1200 × 545 · 53 KB</p>
+        <a class="open-link" href="../public/images/handover-receiver.webp" data-dev-href="/images/handover-receiver.webp" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+    </article></div>
+    </section><p id="empty">No photos match that search.</p></main>
+<script>
+  const onLocalFile = location.protocol === 'file:';
+  for (const image of document.querySelectorAll('img[data-local-src]')) image.src = onLocalFile ? image.dataset.localSrc : image.dataset.devSrc;
+  for (const link of document.querySelectorAll('a[data-dev-href]')) if (!onLocalFile) link.href = link.dataset.devHref;
+  const search = document.querySelector('#search');
+  search.addEventListener('input', () => {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+    for (const group of document.querySelectorAll('.group')) {
+      let inGroup = 0;
+      for (const photo of group.querySelectorAll('.photo')) {
+        photo.hidden = !photo.dataset.search.includes(query);
+        if (!photo.hidden) { visible++; inGroup++; }
+      }
+      group.hidden = inGroup === 0;
+    }
+    document.querySelector('#empty').style.display = visible ? 'none' : 'block';
+  });
+</script></body></html>
